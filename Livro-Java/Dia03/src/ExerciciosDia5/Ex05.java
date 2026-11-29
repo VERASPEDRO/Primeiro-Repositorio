@@ -2,7 +2,7 @@ package ExerciciosDia5;
 
 import java.util.Scanner;
 
-public class Ex04 {
+public class Ex05 {
     public static void main(String[] args) {
         //       5. Crie um programa que leia um valor em reais e a cotação do dólar e apresente o valor convertido.
 

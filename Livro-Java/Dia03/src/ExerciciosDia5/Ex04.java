@@ -3,7 +3,7 @@ package ExerciciosDia5;
 import java.util.Scanner;
 
 
-public class Ex {
+public class Ex04 {
     public static void main(String[] args) {
         ///   4. Crie um programa que leia três notas e apresente a média.
         Scanner entrada04 = new Scanner(System.in);
