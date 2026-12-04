@@ -8,7 +8,7 @@ public class DesafioConversao {
         Scanner teclado = new Scanner(System.in );
 
         System.out.println("digite o primeiro salario: ");
-        String salario1 = teclado.nextLine().replace("," + )
+        String salario1 = teclado.nextLine().replace("," , ".");
 
         System.out.println("digite o segundo salario: ");
         String salario2 = teclado.nextLine();
