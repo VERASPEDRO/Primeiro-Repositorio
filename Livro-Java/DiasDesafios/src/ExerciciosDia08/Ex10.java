@@ -10,6 +10,7 @@ public class Ex10 {
 
         Scanner entrada = new Scanner(System.in);
 
+<<<<<<< HEAD
         System.out.println("Informe o nome do produto");
         String produto = entrada.nextLine();
 
@@ -22,5 +23,19 @@ public class Ex10 {
             System.out.println("AVISO: QTD ABAIXO DO ESTOQUE");
         }
 entrada.close();
+=======
+        System.out.println("Informe o nome do pedido");
+        String produto = entrada.nextLine();
+
+        System.out.println("Infome a QTD de produtos");
+        int quantidade = Integer.parseInt(entrada.nextLine());
+
+        if (quantidade > 10) {
+            System.out.println("tem " + quantidade + " unidades Em estoque ");
+        }else {
+            System.out.println("AVISO: estoque abaixo de 10 UND");
+        }
+
+>>>>>>> origin/DEV
     }
 }

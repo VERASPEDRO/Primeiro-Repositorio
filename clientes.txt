@@ -1,0 +1,4 @@
+João;Blumenau
+João;Blumenau
+Maria;Gaspar
+Pedro;Brusque
