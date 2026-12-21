@@ -10,8 +10,15 @@ public class App {
         Scanner scanner = new Scanner(System.in);
 
         ServiceClientes serviceClientes = new ServiceClientes();
+
+        //carregar os clientes ao iniciar
+        serviceClientes.carregarClientes();
+
+
+
         ControllerClientes controllerClientes =
                 new ControllerClientes(serviceClientes);
+
         ViewClientes viewClientes =
                 new ViewClientes(controllerClientes, scanner);
 
@@ -32,6 +39,10 @@ public class App {
 
         viewProdutos.iniciar();
 
+
+
+        // Salva os clientes ao encerrar
+        serviceClientes.salvarClientes();
 
         scanner.close();
     }
